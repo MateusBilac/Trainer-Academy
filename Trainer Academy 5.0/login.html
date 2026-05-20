@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login • Trainer Academy</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="assets/77dd85053af361df026a03683890a2a4.jpg"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="./login.js" defer></script>
+  </head>
+  <body>
+    <main class="auth-main">
+      <div class="auth-bg" aria-hidden="true"></div>
+
+      <section class="auth-card" aria-label="Autenticação">
+        <div class="auth-top">
+          <div class="logo-wrapper">
+            <img src="./assets/pokeball.svg" alt="pokeball" />
+            <h1>Pokedex</h1>
+          </div>
+        </div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Login e Cadastro">
+          <button
+            type="button"
+            class="auth-tab auth-tab-active"
+            id="login-tab"
+            data-target="login"
+            role="tab"
+            aria-selected="true"
+          >
+            Login
+          </button>
+          <button
+            type="button"
+            class="auth-tab"
+            id="signup-tab"
+            data-target="signup"
+            role="tab"
+            aria-selected="false"
+          >
+            Cadastro
+          </button>
+        </div>
+
+        <div class="auth-forms">
+          <form class="auth-form" id="login-form" data-form="login">
+            <h2>Bem-vindo de volta</h2>
+
+            <label class="auth-label" for="login-email">Email</label>
+            <input
+              id="login-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="voce@exemplo.com"
+            />
+
+            <label class="auth-label" for="login-password">Senha</label>
+            <input
+              id="login-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              minlength="4"
+              placeholder="••••"
+            />
+
+            <button type="submit" class="auth-primary-btn">Entrar</button>
+
+            <p class="auth-link">
+              Não tem conta?
+              <button
+                type="button"
+                class="auth-inline-btn"
+                data-switch="signup"
+              >
+                Cadastre-se
+              </button>
+            </p>
+
+            <p class="auth-message" id="login-message" role="status"></p>
+          </form>
+
+          <form
+            class="auth-form auth-form-hidden"
+            id="signup-form"
+            data-form="signup"
+          >
+            <h2>Criar conta</h2>
+
+            <label class="auth-label" for="signup-name">Nome</label>
+            <input
+              id="signup-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+              placeholder="Seu nome"
+            />
+
+            <label class="auth-label" for="signup-email">Email</label>
+            <input
+              id="signup-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="voce@exemplo.com"
+            />
+
+            <label class="auth-label" for="signup-password">Senha</label>
+            <input
+              id="signup-password"
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              required
+              minlength="4"
+              placeholder="Crie uma senha"
+            />
+
+            <button
+              type="submit"
+              class="auth-primary-btn auth-primary-btn--signup"
+            >
+              Criar conta
+            </button>
+
+            <p class="auth-link">
+              Já tem conta?
+              <button type="button" class="auth-inline-btn" data-switch="login">
+                Fazer login
+              </button>
+            </p>
+
+            <p class="auth-message" id="signup-message" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
